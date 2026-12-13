@@ -1,35 +1,27 @@
 # Solar Customer Analysis
 
-## Table of Contents
-
-- [Project Overview](#Project-Overview)
-- [Data Sources ](#Data-Sources )
-- [Tools](#Tools)
-- [Data Preparation](#Data-Preparation)
-- [Exploratory Data Analysis](#Exploratory-Data-Analysis)
-- [SQL Analysis](#SQL-Analysis)
-- [1.Overall Solar Purchasing Behaviour](##1.Overall-Solar-Purchasing-Behaviour)
-- [2.Customer Age Segmentation](##2.Customer-Age-Segmentation)
-- [3.Regional Purchasing Analysis](##3.Regional-Purchasing-Analysis)
-- [4.Installer Distance and Purchasing Behaviour](##4.Installer-Distance-and-Purchasing-Behaviour)
-- [5.Income Analysis by Education Level](##5.Income-Analysis-by-Education-Level)
-- [Key Findings](#Key-Findings)
-- [Dashboard Preview](#Dashboard-Preview)
-- [Recommendations](#Recommendations)
-- [Limitations](#Limitations)
-- [Conclusion](#Conclusion)
 
 ## Project Overview
-This project analyses solar customer data to identify purchasing patterns and trends across income levels, age groups and installer distance.
+The SunVolt Customer Analytics project explores customer demographics, purchasing behaviour and solar system adoption.
+
+Using SQL Server for data preparation and analysis and Power BI for data visualisation, the project examines customer purchasing patterns across income bands, age groups, regions and installer distances.
+
+The objective is to transform customer data into meaningful insights that can support business understanding and decision-making.
 
 ### Data Sources 
 The primary dataset used for this analysis is the "SunVolt_Solar_Customer_Data.csv" file.
 
 ### Tools
 
-- Microsoft Excel - Source data for analysis and reviewing
-- SQL Server Management Studio (SSMS) - Data Analysis
-- Microsoft Power BI - Creating reports, dashboards and providing key indicators
+- SQL Server: Database management and data querying.
+
+- SQL: Data preparation, manipulation and analysis.
+
+- Microsoft Power BI: Dashboard development and visualisation.
+
+- DAX: Calculated measures and analytical metrics.
+
+- GitHub: Project documentation and version control.
 
  ### Data Preparation
  In the initial data preparation phase, the following tasks were performed:
@@ -133,17 +125,60 @@ HAVING COUNT(*) >= 100
 ORDER BY avg_income DESC;
 ```
 
-### Key Findings
-  The analysis of 1026 customer records revealed several patterns in solar system adaptation:
-- The overall conversion rate was 48.25% revealing that less than half of the customers in the dataset purchased a solar system
-- Customers earning between R30 000 and R49 000 recorded a conversion rate of 50.50%, marking them as an important segment for understanding solar adoption.
-- Customers aged between 30-39 had the highest conversion rate, recorded at 59.49%. In comparison customers aged 60 and above recorded the lowest conversion rate at 31.62%. This shows that customers who are aged between 30-39 were more likely to purchase solar systems.
-- Customers located between 2-5 km from the nearest installer, recorded a conversion rate of 58.64%, higlighting this distance category as an important segment in the analysis
+### Key Metrics
+  
+
+| Metric | Result |
+|---|---:|
+| Total Customers | 1,026 |
+| Solar System Purchases | 495 |
+| Overall Conversion Rate | 48.25% |
+
+## Key Findings
+
+- The 30K–49K income band recorded a 50.50% conversion rate.
+- Customers living 2–5 km from an installer recorded a 58.64% conversion rate.
+- Customers aged 30–39 recorded a 59.49% conversion rate.
+
+
+## Dashboard Features
+
+### Overview
+
+Total customer and purchase KPIs.
+
+Overall conversion rate and average annual income.
+
+Conversion rate by region.
+
+Purchases by education level.
+
+Customer solar purchase distribution.
+
+Region and age-group slicers.
+
+### Customer Profile
+
+Conversion rate by income band.
+
+Conversion rate by installer distance.
+
+Conversion rate by age group and homeownership.
+
+Customer segment KPI summaries.
+
+Key customer insights.
 
 
 ### Dashboard Preview
+[![SunVolt Overview Dashboard](./SunVolt-Overview.png)](./SunVolt-Overview.png)
 
- ![SunVolt Power BI Dashboard](SunVolt_Dashboard_Preview.png)
+### 2. Customer Profile Dashboard
+
+[![SunVolt Customer Profile Dashboard](./SunVolt-Customer-Profile.png)](./SunVolt-Customer-Profile.png)
+
+---
+ 
 
  ### Recommendations
 
